@@ -6,14 +6,14 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>WUSTHO BINA INSAN — Sistem Akademik & Jurnal Mengajar</title>
+  <title>PKBM TUNAS BARU — Sistem Akademik & Jurnal Mengajar</title>
 
   <!-- KONFIGURASI PWA (AGAR BISA DI-INSTALL SEBAGAI APLIKASI MANDIRI) -->
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#15803d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="apple-touch-icon" href="logo-wustho.png">
+  <link rel="apple-touch-icon" href="logo-tunas.png">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -94,7 +94,7 @@
     @keyframes spinRight { 100% { transform: rotate(360deg); } }
     @keyframes spinLeft { 100% { transform: rotate(-360deg); } }
 
-    /* ================= LOGIN SCREEN (TEMA WUSTHO BINA INSAN) ================= */
+    /* ================= LOGIN SCREEN (TEMA PKBM TUNAS BARU) ================= */
     .login-wrapper {
       min-height: 100vh;
       background: radial-gradient(circle at 15% 20%, #064e3b 0%, #022c22 60%, #011812 100%);
@@ -292,7 +292,7 @@
         <div class="orbit-ring"></div>
       </div>
       <h6 id="loaderText" class="fw-bold text-white mb-1">Menyinkronkan Sistem...</h6>
-      <small class="text-warning opacity-90">WUSTHO BINA INSAN — Academic Cloud</small>
+      <small class="text-warning opacity-90">PKBM TUNAS BARU — Academic Cloud</small>
     </div>
   </div>
 
@@ -300,13 +300,13 @@
   <div id="pageLogin" class="login-wrapper">
     <div class="login-box">
       <div class="text-center mb-4">
-        <img src="logo-wustho.png" alt="Logo Wustho Bina Insan" class="logo-wustho-login mb-2">
+        <img src="logo-tunas.png" alt="Logo PKBM TUNAS BARU" class="logo-tunas-login mb-2">
         <div class="mt-2 mb-1">
           <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 rounded-pill px-3 py-1 fw-bold">
             PORTAL AKADEMIK DIGITAL
           </span>
         </div>
-        <h3 class="fw-extrabold text-dark mt-2 mb-1" style="letter-spacing: -0.02em;">WUSTHO BINA INSAN</h3>
+        <h3 class="fw-extrabold text-dark mt-2 mb-1" style="letter-spacing: -0.02em;">PKBM TUNAS BARU</h3>
         <p class="text-muted small">Sistem Terpadu Jadwal, Jurnal, Penilaian & Presensi</p>
       </div>
       <div class="mb-3">
@@ -359,7 +359,7 @@
       <div id="secDashboard" class="admin-sec">
         <div class="d-flex justify-content-between align-items-center mb-4">
           <div>
-            <h4 class="fw-bold m-0">Dashboard Eksekutif — WUSTHO BINA INSAN</h4>
+            <h4 class="fw-bold m-0">Dashboard Eksekutif — PKBM TUNAS BARU</h4>
             <p class="text-muted small m-0">Pusat kendali data guru, santri/murid, dan jadwal terintegrasi</p>
           </div>
           <span id="badgeTanggalAdmin" class="badge bg-white text-dark border px-3 py-2 rounded-pill shadow-sm"></span>
@@ -860,8 +860,8 @@
     // =========================================================================
 
     // IDENTITAS DEFAULT OTOMATIS (TANPA PERLU UPLOAD MANUAL DI ADMIN)
-    const DEFAULT_NAMA_SEKOLAH = "WUSTHO BINA INSAN";
-    const DEFAULT_LOGO_SEKOLAH = "logo-wustho.png";
+    const DEFAULT_NAMA_SEKOLAH = "PKBM TUNAS BARU";
+    const DEFAULT_LOGO_SEKOLAH = "logo-tunas.png";
 
     // LOGIKA TOMBOL INSTALL APLIKASI (PWA)
     let deferredPrompt;
